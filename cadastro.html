@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VagasNow — Cadastro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="cadastro">
+
+<div class="auth-page">
+
+  <!-- LADO ESQUERDO -->
+  <div class="auth-left">
+    <a href="index.html" class="auth-left-logo">Vagas<span>Now</span></a>
+
+    <div class="auth-left-content">
+      <div class="auth-left-tag">Comece agora</div>
+      <h2>Crie seu<br>perfil <span>profissional.</span></h2>
+      <p>
+        Junte-se a milhares de profissionais que já encontraram oportunidades incríveis através da VagasNow.
+        Seu próximo emprego começa com um cadastro.
+      </p>
+    </div>
+
+    <div class="auth-left-stats">
+      <div class="auth-stat">
+        <div class="auth-stat-number">12k+</div>
+        <div class="auth-stat-label">Usuários cadastrados</div>
+      </div>
+      <div class="auth-stat">
+        <div class="auth-stat-number">5 áreas</div>
+        <div class="auth-stat-label">Profissionais cobertas</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORMULÁRIO -->
+  <div class="auth-right">
+    <div class="auth-box">
+      <div class="auth-box-title">Criar conta</div>
+      <div class="auth-box-sub">
+        Já tem uma conta? <a href="login.html">Fazer login</a>
+      </div>
+
+      <div id="alerta-cadastro" class="alert"></div>
+
+      <form id="form-cadastro" novalidate>
+
+        <!-- DADOS PESSOAIS -->
+        <div class="form-group">
+          <label for="nome">Nome completo *</label>
+          <input type="text" id="nome" placeholder="Seu nome completo" autocomplete="name">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" placeholder="seu@email.com" autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label for="area">Área profissional *</label>
+            <select id="area">
+              <option value="" disabled selected>Selecione…</option>
+              <option value="TI">Tecnologia da Informação</option>
+              <option value="Administração">Administração</option>
+              <option value="Design">Design</option>
+              <option value="Marketing">Marketing</option>
+              <option value="Atendimento">Atendimento</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="cargo">Cargo desejado *</label>
+          <input type="text" id="cargo" placeholder="Ex: Desenvolvedor Front-End, Designer UX…">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="experiencia">Nível de experiência *</label>
+            <select id="experiencia">
+              <option value="" disabled selected>Selecione…</option>
+              <option value="0">Sem experiência</option>
+              <option value="1">Menos de 1 ano</option>
+              <option value="2">1 – 2 anos</option>
+              <option value="5">3 – 5 anos</option>
+              <option value="10">5 – 10 anos</option>
+              <option value="99">Mais de 10 anos</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="linkedin">LinkedIn (opcional)</label>
+            <input type="text" id="linkedin" placeholder="linkedin.com/in/seu-perfil">
+          </div>
+        </div>
+
+        <div class="divider">Segurança</div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="senha">Senha *</label>
+            <input type="password" id="senha" placeholder="Mín. 6 caracteres" autocomplete="new-password">
+          </div>
+          <div class="form-group">
+            <label for="confirma-senha">Confirmar senha *</label>
+            <input type="password" id="confirma-senha" placeholder="Repita a senha" autocomplete="new-password">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Criar minha conta →
+        </button>
+      </form>
+
+      <div class="auth-link-bottom">
+        Ao cadastrar, você concorda com nossos <a href="#">Termos de Uso</a>.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

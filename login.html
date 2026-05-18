@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VagasNow — Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="login">
+
+<div class="auth-page">
+
+  <!-- LADO ESQUERDO -->
+  <div class="auth-left">
+    <a href="index.html" class="auth-left-logo">Vagas<span>Now</span></a>
+
+    <div class="auth-left-content">
+      <div class="auth-left-tag">Bem-vindo de volta</div>
+      <h2>Acesse seu<br>perfil <span>agora.</span></h2>
+      <p>
+        Continue de onde parou. Visualize suas informações, acompanhe oportunidades e mantenha seu perfil atualizado.
+      </p>
+    </div>
+
+    <div class="auth-left-stats">
+      <div class="auth-stat">
+        <div class="auth-stat-number">840+</div>
+        <div class="auth-stat-label">Empresas parceiras</div>
+      </div>
+      <div class="auth-stat">
+        <div class="auth-stat-number">98%</div>
+        <div class="auth-stat-label">Satisfação dos usuários</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORMULÁRIO -->
+  <div class="auth-right">
+    <div class="auth-box">
+      <div class="auth-box-title">Entrar</div>
+      <div class="auth-box-sub">
+        Não tem conta? <a href="cadastro.html">Criar agora — é grátis</a>
+      </div>
+
+      <div id="alerta-login" class="alert"></div>
+
+      <form id="form-login" novalidate>
+
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com" autocomplete="email">
+        </div>
+
+        <div class="form-group">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" placeholder="Sua senha" autocomplete="current-password">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full" style="margin-top:8px;">
+          Entrar na conta →
+        </button>
+
+      </form>
+
+      <div class="auth-link-bottom" style="margin-top:28px;">
+        Esqueceu a senha? <a href="#">Recuperar acesso</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
